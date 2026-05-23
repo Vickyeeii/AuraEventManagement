@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import Lenis from "lenis";
+import { Analytics } from "@vercel/analytics/react";
 import CustomCursor from "./components/CustomCursor";
 import Preloader from "./components/Preloader";
 import Navbar from "./components/Navbar";
@@ -58,6 +59,9 @@ function App() {
     <>
       {/* High-End preloader */}
       <Preloader onComplete={() => setLoading(false)} />
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
 
       <div className="relative min-h-screen bg-brand-bg text-brand-text overflow-x-hidden font-sans">
         {/* Film Grain Overlay */}
